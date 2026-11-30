@@ -93,6 +93,7 @@ export class ParticleSystem {
 
   setReducedMotion(reduced) {
     this.reducedMotion = Boolean(reduced);
+    this._syncWarpVisibility();
   }
 
   setGameplayMode(active) {
@@ -103,9 +104,10 @@ export class ParticleSystem {
   }
 
   _syncWarpVisibility() {
-    this.warpLines.visible = this.gameplayMode && (this.warpStyle === 'starfield' || this.warpStyle === 'hyper_needles');
-    this.gridRails.visible = this.gameplayMode && this.warpStyle === 'grid_rails';
-    this.helixGroup.visible = this.gameplayMode && this.warpStyle === 'dual_helix';
+    const showWarp = this.gameplayMode && !this.reducedMotion;
+    this.warpLines.visible = showWarp && (this.warpStyle === 'starfield' || this.warpStyle === 'hyper_needles');
+    this.gridRails.visible = showWarp && this.warpStyle === 'grid_rails';
+    this.helixGroup.visible = showWarp && this.warpStyle === 'dual_helix';
   }
 
   applyVisualCombo(combo) {
@@ -524,6 +526,16 @@ export class ParticleSystem {
     const cSpark = new THREE.Color(theme.spark || 0xffffff);
     const cWhite = new THREE.Color(0xffffff);
 
+    if (this.reducedMotion) {
+      this.spawnShockwave(x, y, z, theme.right, 4.6, 0.42, 'ring', 0);
+      for (let i = 0; i < 24; i++) {
+        const a = (i / 24) * Math.PI * 2;
+        const spd = 2.0 + Math.random() * 2.8;
+        this._emitEmber(x, y, z, Math.cos(a) * spd, Math.sin(a) * spd, 0, i % 2 === 0 ? cRight : cLeft, 0.65, 0.35);
+      }
+      return;
+    }
+
     this.tunnelWaveAge = 0;
     this.tunnelWaveColor.setHex(theme.right);
     this._spawnCoreFlash(x, y, z, theme.right);
@@ -603,6 +615,14 @@ export class ParticleSystem {
 
   spawnBurst(x, y, z, hexColor, vx = 0, vy = 0, count = 48) {
     const c = new THREE.Color(hexColor);
+    if (this.reducedMotion) {
+      for (let i = 0; i < 10; i++) {
+        const a = Math.random() * Math.PI * 2;
+        const spd = 1.2 + Math.random() * 2.2;
+        this._emitEmber(x, y, z, Math.cos(a) * spd, Math.sin(a) * spd, 0, c, 0.55, 0.28);
+      }
+      return;
+    }
     const white = new THREE.Color(0xffffff);
     const vMag = Math.hypot(vx, vy);
     const dirX = vMag > 0.2 ? vx / vMag : 0;
@@ -653,7 +673,7 @@ export class ParticleSystem {
     }
     this.dust.geometry.attributes.position.needsUpdate = true;
     this.dustMat.size = this.gameplayMode ? (0.15 + bassEnergy * 0.09 + perfBoost * 0.04) : 0.11;
-    this.dustMat.opacity = this.gameplayMode ? (0.80 + streakBoost * 0.18) : 0.35;
+    this.dustMat.opacity = this.gameplayMode ? (this.reducedMotion ? 0.38 : (0.80 + streakBoost * 0.18)) : 0.35;
 
     // Active warp environment animation
     if (this.gameplayMode) {
@@ -702,22 +722,25 @@ export class ParticleSystem {
           waveGlow = Math.max(0, 1 - dist / 9.5) * (1 - this.tunnelWaveAge / 0.85);
         }
 
-        // Motion mode (calmed when reducedMotion is enabled)
-        if (!this.reducedMotion && this.tunnelMotion === 'slow_roll') {
-          r.rotation.z += 0.22 * dt;
-        } else if (this.tunnelMotion === 'helix_twist') {
-          r.rotation.z += 0.32 * dt;
-        } else if (this.tunnelMotion === 'counter_spin') {
-          r.rotation.z += (r.userData.idx % 2 === 0 ? 0.35 : -0.35) * dt;
+        // Motion mode (completely steady when reducedMotion is enabled)
+        if (!this.reducedMotion) {
+          if (this.tunnelMotion === 'slow_roll') {
+            r.rotation.z += 0.22 * dt;
+          } else if (this.tunnelMotion === 'helix_twist') {
+            r.rotation.z += 0.32 * dt;
+          } else if (this.tunnelMotion === 'counter_spin') {
+            r.rotation.z += (r.userData.idx % 2 === 0 ? 0.35 : -0.35) * dt;
+          }
         }
 
-        const breath = this.tunnelMotion === 'breathing'
+        const breath = (!this.reducedMotion && this.tunnelMotion === 'breathing')
           ? Math.sin(this.elapsed * 3.2 + r.userData.idx * 0.65) * 0.08
           : 0;
-        const s = 1 + breath + bassEnergy * (0.06 + streakBoost * 0.04) + waveGlow * 0.14;
+        const bassScale = this.reducedMotion ? 0.015 : (0.06 + streakBoost * 0.04);
+        const s = 1 + breath + bassEnergy * bassScale + waveGlow * 0.14;
         r.scale.set(s, s, 1);
         r.material.color.copy(baseRingCol).lerp(this.tunnelWaveColor, waveGlow * 0.85);
-        r.material.opacity = Math.min(0.95, 0.32 + bassEnergy * 0.38 + streakBoost * 0.18 + waveGlow * 0.55);
+        r.material.opacity = this.reducedMotion ? 0.22 : Math.min(0.95, 0.32 + bassEnergy * 0.38 + streakBoost * 0.18 + waveGlow * 0.55);
       }
     }
 

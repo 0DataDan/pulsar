@@ -232,9 +232,9 @@ const runner = new ChartRunner(scene, particles, audio, (grade, snap, meta = {})
   }
 
   if (meta.isCrush) {
-    cameraPunch = reducedFx ? 0.10 : 0.54;
+    cameraPunch = reducedFx ? 0.0 : 0.54;
     cameraShake = reducedFx ? 0.0 : 0.11;
-    bloomBoost = reducedFx ? 0.08 : 0.42;
+    bloomBoost = reducedFx ? 0.0 : 0.42;
     pulseScreenEdge('flash-crush');
   } else if (meta.isPerfect) {
     bloomBoost = Math.max(bloomBoost, 0.22);
@@ -329,6 +329,7 @@ function applyVisualCombo(combo) {
 
 function setSceneMode(activeTunnel, showFrame = activeTunnel) {
   hitFrame.visible = showFrame;
+  particles.gameplayMode = activeTunnel;
   particles.dust.visible = true;
   particles._syncWarpVisibility();
   for (const r of particles.rings) r.visible = true;
@@ -771,7 +772,7 @@ function animate(now) {
   cameraPunch *= Math.pow(0.06, dt);
   cameraShake *= Math.pow(0.02, dt);
   bloomBoost *= Math.pow(0.04, dt);
-  bloomPass.strength = (reducedFx ? 0.58 : 0.80) + bloomBoost + (reducedFx ? 0 : Math.min(0.20, currentPerfStreak * 0.01));
+  bloomPass.strength = (reducedFx ? 0.32 : 0.82) + bloomBoost + (reducedFx ? 0 : Math.min(0.20, currentPerfStreak * 0.01));
   const sx = (Math.random() - 0.5) * cameraShake;
   const sy = (Math.random() - 0.5) * cameraShake;
   camera.position.set(sx, 0.1 + sy, 6.2 - cameraPunch);
