@@ -303,8 +303,8 @@ export class ChartRunner {
         item.group.scale.setScalar(nearBeat && tether.crushing ? scale * 0.82 : scale);
         item.innerMat.color.copy(item.baseInner).lerp(white, nearBeat ? 0.5 : 0.0);
 
-        const crushEarly = isCameraMode ? 0.175 : 0.13;
-        const crushLate = isCameraMode ? 0.24 : 0.19;
+        const crushEarly = isCameraMode ? 0.22 : 0.14;
+        const crushLate = isCameraMode ? 0.26 : 0.20;
         if (!item.hit && evalDt <= crushEarly && evalDt >= -crushLate && tether.crushing) {
           const grade = Math.abs(evalDt) <= Math.max(perfectWin, 0.145) ? 'PERFECT' : 'GOOD';
           this._registerHit(item, i, grade, true);

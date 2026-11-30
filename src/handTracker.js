@@ -343,24 +343,27 @@ export class HandTracker {
         seen.left = true;
         seen.right = true;
 
-        // Clap check 1: palms physically close OR rushing rapidly inward together
+        // Clap check 1: palms physically touching (~1.4-1.6 world units between palm centers) OR closing inward
         const curSpan = Math.hypot(
           this.hands.right.x - this.hands.left.x,
           this.hands.right.y - this.hands.left.y
         );
         const closingSpeed = (this.prevSpan - curSpan) / detectDt;
-        if (curSpan < 2.35) {
+        if (curSpan < 3.5) {
           this.lastBothCloseTime = now;
         }
-        if (curSpan < 1.12 || (curSpan < 1.95 && closingSpeed > 4.2)) {
-          this.clapUntil = Math.max(this.clapUntil, now + 210);
+        if (curSpan < 1.65 || (curSpan < 2.55 && closingSpeed > 2.5)) {
+          this.clapUntil = Math.max(this.clapUntil, now + 280);
         }
         this.prevSpan = curSpan;
       } else if (detected.length === 1) {
         const d = detected[0];
-        // Clap check 2: 2 close hands suddenly merged into 1 central hand silhouette on impact
-        if (now - this.lastBothCloseTime < 220 && d.px > 0.25 && d.px < 0.75) {
-          this.clapUntil = Math.max(this.clapUntil, now + 220);
+        // Clap check 2: 2 hands suddenly merged into 1 central silhouette on impact (even on fast 1-frame claps)
+        if (now - this.lastBothCloseTime < 320 && d.px > 0.20 && d.px < 0.80) {
+          this.clapUntil = Math.max(this.clapUntil, now + 280);
+          // Hold occluded hand alive through the clap so the tether doesn't drop on pull-apart
+          this.hands.left.lastSeen = now;
+          this.hands.right.lastSeen = now;
         }
 
         const L = this.hands.left;
