@@ -1,0 +1,1072 @@
+{
+  "id": "fire-and-overclock",
+  "title": "FIRE AND",
+  "artist": "PULSAR Library",
+  "difficulty": "overclock",
+  "bpm": 87,
+  "offsetMs": 220,
+  "approachBeats": 3.5,
+  "audioUrl": "./assets/audio/track-05.mp3",
+  "notes": [
+    {
+      "beat": 4.0,
+      "type": "drift",
+      "angle": -14,
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 8.0,
+      "type": "drift",
+      "angle": 0,
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 12.0,
+      "type": "drift",
+      "angle": 14,
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 16.0,
+      "type": "crush",
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 18.0,
+      "type": "gate",
+      "angle": 0,
+      "x": 0.0,
+      "y": 0.0,
+      "span": "wide"
+    },
+    {
+      "beat": 19.0,
+      "type": "gate",
+      "angle": 24,
+      "x": 0.0,
+      "y": 0.14,
+      "span": "normal"
+    },
+    {
+      "beat": 20.0,
+      "type": "gate",
+      "angle": -36,
+      "x": 0.0,
+      "y": 0.22,
+      "span": "normal"
+    },
+    {
+      "beat": 20.5,
+      "type": "gate",
+      "angle": -26,
+      "x": 0.0,
+      "y": 0.0,
+      "span": "normal"
+    },
+    {
+      "beat": 21.0,
+      "type": "gate",
+      "angle": 0,
+      "x": 0.0,
+      "y": 0.06,
+      "span": "normal"
+    },
+    {
+      "beat": 21.5,
+      "type": "gate",
+      "angle": 10,
+      "x": 0.0,
+      "y": 0.0,
+      "span": "normal"
+    },
+    {
+      "beat": 22.0,
+      "type": "gate",
+      "angle": 36,
+      "x": 0.0,
+      "y": -0.22,
+      "span": "normal"
+    },
+    {
+      "beat": 22.5,
+      "type": "gate",
+      "angle": 26,
+      "x": 0.0,
+      "y": 0.0,
+      "span": "normal"
+    },
+    {
+      "beat": 23.0,
+      "type": "gate",
+      "angle": 14,
+      "x": 0.0,
+      "y": -0.06,
+      "span": "normal"
+    },
+    {
+      "beat": 23.5,
+      "type": "gate",
+      "angle": 4,
+      "x": 0.0,
+      "y": 0.0,
+      "span": "normal"
+    },
+    {
+      "beat": 24.0,
+      "type": "crush",
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 26.0,
+      "type": "gate",
+      "angle": 16,
+      "x": 0.0,
+      "y": 0.0,
+      "span": "tight"
+    },
+    {
+      "beat": 28.0,
+      "type": "gate",
+      "angle": -36,
+      "x": 0.0,
+      "y": 0.22,
+      "span": "normal"
+    },
+    {
+      "beat": 29.0,
+      "type": "gate",
+      "angle": 0,
+      "x": 0.0,
+      "y": 0.06,
+      "span": "normal"
+    },
+    {
+      "beat": 30.0,
+      "type": "gate",
+      "angle": 36,
+      "x": 0.0,
+      "y": -0.22,
+      "span": "normal"
+    },
+    {
+      "beat": 31.0,
+      "type": "gate",
+      "angle": 14,
+      "x": 0.0,
+      "y": -0.06,
+      "span": "normal"
+    },
+    {
+      "beat": 32.0,
+      "type": "crush",
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 34.0,
+      "type": "gate",
+      "angle": 0,
+      "x": 0.0,
+      "y": 0.0,
+      "span": "wide"
+    },
+    {
+      "beat": 35.0,
+      "type": "gate",
+      "angle": -24,
+      "x": 0.0,
+      "y": 0.14,
+      "span": "normal"
+    },
+    {
+      "beat": 36.0,
+      "type": "gate",
+      "angle": 34,
+      "x": 0.0,
+      "y": 0.22,
+      "span": "normal"
+    },
+    {
+      "beat": 36.5,
+      "type": "gate",
+      "angle": 24,
+      "x": 0.0,
+      "y": 0.0,
+      "span": "normal"
+    },
+    {
+      "beat": 37.0,
+      "type": "gate",
+      "angle": 10,
+      "x": 0.0,
+      "y": 0.06,
+      "span": "normal"
+    },
+    {
+      "beat": 38.0,
+      "type": "gate",
+      "angle": -34,
+      "x": 0.0,
+      "y": -0.22,
+      "span": "normal"
+    },
+    {
+      "beat": 38.5,
+      "type": "gate",
+      "angle": -24,
+      "x": 0.0,
+      "y": 0.0,
+      "span": "normal"
+    },
+    {
+      "beat": 39.0,
+      "type": "gate",
+      "angle": -10,
+      "x": 0.0,
+      "y": -0.06,
+      "span": "normal"
+    },
+    {
+      "beat": 39.5,
+      "type": "gate",
+      "angle": 0,
+      "x": 0.0,
+      "y": 0.0,
+      "span": "normal"
+    },
+    {
+      "beat": 40.0,
+      "type": "crush",
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 42.0,
+      "type": "gate",
+      "angle": -16,
+      "x": 0.0,
+      "y": 0.0,
+      "span": "tight"
+    },
+    {
+      "beat": 44.0,
+      "type": "gate",
+      "angle": 34,
+      "x": 0.0,
+      "y": 0.22,
+      "span": "normal"
+    },
+    {
+      "beat": 45.0,
+      "type": "gate",
+      "angle": 10,
+      "x": 0.0,
+      "y": 0.06,
+      "span": "normal"
+    },
+    {
+      "beat": 46.0,
+      "type": "gate",
+      "angle": -34,
+      "x": 0.0,
+      "y": -0.22,
+      "span": "normal"
+    },
+    {
+      "beat": 46.5,
+      "type": "gate",
+      "angle": -24,
+      "x": 0.0,
+      "y": 0.0,
+      "span": "normal"
+    },
+    {
+      "beat": 47.0,
+      "type": "gate",
+      "angle": -10,
+      "x": 0.0,
+      "y": -0.06,
+      "span": "normal"
+    },
+    {
+      "beat": 48.0,
+      "type": "crush",
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 50.0,
+      "type": "gate",
+      "angle": 0,
+      "x": 0.0,
+      "y": 0.0,
+      "span": "wide"
+    },
+    {
+      "beat": 51.0,
+      "type": "gate",
+      "angle": 24,
+      "x": 0.0,
+      "y": 0.14,
+      "span": "normal"
+    },
+    {
+      "beat": 52.0,
+      "type": "gate",
+      "angle": -36,
+      "x": 0.0,
+      "y": 0.22,
+      "span": "normal"
+    },
+    {
+      "beat": 52.5,
+      "type": "gate",
+      "angle": -26,
+      "x": 0.0,
+      "y": 0.0,
+      "span": "normal"
+    },
+    {
+      "beat": 53.0,
+      "type": "gate",
+      "angle": 0,
+      "x": 0.0,
+      "y": 0.06,
+      "span": "normal"
+    },
+    {
+      "beat": 53.5,
+      "type": "gate",
+      "angle": 10,
+      "x": 0.0,
+      "y": 0.0,
+      "span": "normal"
+    },
+    {
+      "beat": 54.0,
+      "type": "gate",
+      "angle": 36,
+      "x": 0.0,
+      "y": -0.22,
+      "span": "normal"
+    },
+    {
+      "beat": 54.5,
+      "type": "gate",
+      "angle": 26,
+      "x": 0.0,
+      "y": 0.0,
+      "span": "normal"
+    },
+    {
+      "beat": 55.0,
+      "type": "gate",
+      "angle": 14,
+      "x": 0.0,
+      "y": -0.06,
+      "span": "normal"
+    },
+    {
+      "beat": 55.5,
+      "type": "gate",
+      "angle": 4,
+      "x": 0.0,
+      "y": 0.0,
+      "span": "normal"
+    },
+    {
+      "beat": 56.0,
+      "type": "crush",
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 58.0,
+      "type": "gate",
+      "angle": 16,
+      "x": 0.0,
+      "y": 0.0,
+      "span": "tight"
+    },
+    {
+      "beat": 60.0,
+      "type": "gate",
+      "angle": -36,
+      "x": 0.0,
+      "y": 0.22,
+      "span": "normal"
+    },
+    {
+      "beat": 61.0,
+      "type": "gate",
+      "angle": 0,
+      "x": 0.0,
+      "y": 0.06,
+      "span": "normal"
+    },
+    {
+      "beat": 62.0,
+      "type": "gate",
+      "angle": 36,
+      "x": 0.0,
+      "y": -0.22,
+      "span": "normal"
+    },
+    {
+      "beat": 63.0,
+      "type": "gate",
+      "angle": 14,
+      "x": 0.0,
+      "y": -0.06,
+      "span": "normal"
+    },
+    {
+      "beat": 64.0,
+      "type": "crush",
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 66.0,
+      "type": "gate",
+      "angle": 0,
+      "x": 0.0,
+      "y": 0.0,
+      "span": "wide"
+    },
+    {
+      "beat": 67.0,
+      "type": "gate",
+      "angle": -24,
+      "x": 0.0,
+      "y": 0.14,
+      "span": "normal"
+    },
+    {
+      "beat": 68.0,
+      "type": "gate",
+      "angle": 34,
+      "x": 0.0,
+      "y": 0.22,
+      "span": "normal"
+    },
+    {
+      "beat": 68.5,
+      "type": "gate",
+      "angle": 24,
+      "x": 0.0,
+      "y": 0.0,
+      "span": "normal"
+    },
+    {
+      "beat": 69.0,
+      "type": "gate",
+      "angle": 10,
+      "x": 0.0,
+      "y": 0.06,
+      "span": "normal"
+    },
+    {
+      "beat": 70.0,
+      "type": "gate",
+      "angle": -34,
+      "x": 0.0,
+      "y": -0.22,
+      "span": "normal"
+    },
+    {
+      "beat": 70.5,
+      "type": "gate",
+      "angle": -24,
+      "x": 0.0,
+      "y": 0.0,
+      "span": "normal"
+    },
+    {
+      "beat": 71.0,
+      "type": "gate",
+      "angle": -10,
+      "x": 0.0,
+      "y": -0.06,
+      "span": "normal"
+    },
+    {
+      "beat": 71.5,
+      "type": "gate",
+      "angle": 0,
+      "x": 0.0,
+      "y": 0.0,
+      "span": "normal"
+    },
+    {
+      "beat": 72.0,
+      "type": "crush",
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 74.0,
+      "type": "gate",
+      "angle": -16,
+      "x": 0.0,
+      "y": 0.0,
+      "span": "tight"
+    },
+    {
+      "beat": 76.0,
+      "type": "gate",
+      "angle": 34,
+      "x": 0.0,
+      "y": 0.22,
+      "span": "normal"
+    },
+    {
+      "beat": 77.0,
+      "type": "gate",
+      "angle": 10,
+      "x": 0.0,
+      "y": 0.06,
+      "span": "normal"
+    },
+    {
+      "beat": 78.0,
+      "type": "gate",
+      "angle": -34,
+      "x": 0.0,
+      "y": -0.22,
+      "span": "normal"
+    },
+    {
+      "beat": 78.5,
+      "type": "gate",
+      "angle": -24,
+      "x": 0.0,
+      "y": 0.0,
+      "span": "normal"
+    },
+    {
+      "beat": 79.0,
+      "type": "gate",
+      "angle": -10,
+      "x": 0.0,
+      "y": -0.06,
+      "span": "normal"
+    },
+    {
+      "beat": 80.0,
+      "type": "drift",
+      "angle": 0,
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 84.0,
+      "type": "drift",
+      "angle": -14,
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 88.0,
+      "type": "drift",
+      "angle": 0,
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 92.0,
+      "type": "drift",
+      "angle": 14,
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 96.0,
+      "type": "drift",
+      "angle": 0,
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 100.0,
+      "type": "drift",
+      "angle": -14,
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 104.0,
+      "type": "drift",
+      "angle": 0,
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 108.0,
+      "type": "drift",
+      "angle": 14,
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 112.0,
+      "type": "crush",
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 114.0,
+      "type": "gate",
+      "angle": 0,
+      "x": 0.0,
+      "y": 0.0,
+      "span": "wide"
+    },
+    {
+      "beat": 115.0,
+      "type": "gate",
+      "angle": 24,
+      "x": 0.0,
+      "y": 0.14,
+      "span": "normal"
+    },
+    {
+      "beat": 116.0,
+      "type": "gate",
+      "angle": -36,
+      "x": 0.0,
+      "y": 0.22,
+      "span": "normal"
+    },
+    {
+      "beat": 117.0,
+      "type": "gate",
+      "angle": 0,
+      "x": 0.0,
+      "y": 0.06,
+      "span": "normal"
+    },
+    {
+      "beat": 118.0,
+      "type": "gate",
+      "angle": 36,
+      "x": 0.0,
+      "y": -0.22,
+      "span": "normal"
+    },
+    {
+      "beat": 119.0,
+      "type": "gate",
+      "angle": 14,
+      "x": 0.0,
+      "y": -0.06,
+      "span": "normal"
+    },
+    {
+      "beat": 120.0,
+      "type": "crush",
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 122.0,
+      "type": "gate",
+      "angle": 16,
+      "x": 0.0,
+      "y": 0.0,
+      "span": "tight"
+    },
+    {
+      "beat": 124.0,
+      "type": "gate",
+      "angle": -36,
+      "x": 0.0,
+      "y": 0.22,
+      "span": "normal"
+    },
+    {
+      "beat": 125.0,
+      "type": "gate",
+      "angle": 0,
+      "x": 0.0,
+      "y": 0.06,
+      "span": "normal"
+    },
+    {
+      "beat": 126.0,
+      "type": "gate",
+      "angle": 36,
+      "x": 0.0,
+      "y": -0.22,
+      "span": "normal"
+    },
+    {
+      "beat": 127.0,
+      "type": "gate",
+      "angle": 14,
+      "x": 0.0,
+      "y": -0.06,
+      "span": "normal"
+    },
+    {
+      "beat": 128.0,
+      "type": "crush",
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 130.0,
+      "type": "gate",
+      "angle": 0,
+      "x": 0.0,
+      "y": 0.0,
+      "span": "wide"
+    },
+    {
+      "beat": 131.0,
+      "type": "gate",
+      "angle": -24,
+      "x": 0.0,
+      "y": 0.14,
+      "span": "normal"
+    },
+    {
+      "beat": 132.0,
+      "type": "gate",
+      "angle": 34,
+      "x": 0.0,
+      "y": 0.22,
+      "span": "normal"
+    },
+    {
+      "beat": 132.5,
+      "type": "gate",
+      "angle": 24,
+      "x": 0.0,
+      "y": 0.0,
+      "span": "normal"
+    },
+    {
+      "beat": 133.0,
+      "type": "gate",
+      "angle": 10,
+      "x": 0.0,
+      "y": 0.06,
+      "span": "normal"
+    },
+    {
+      "beat": 134.0,
+      "type": "gate",
+      "angle": -34,
+      "x": 0.0,
+      "y": -0.22,
+      "span": "normal"
+    },
+    {
+      "beat": 135.0,
+      "type": "gate",
+      "angle": -10,
+      "x": 0.0,
+      "y": -0.06,
+      "span": "normal"
+    },
+    {
+      "beat": 136.0,
+      "type": "crush",
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 138.0,
+      "type": "gate",
+      "angle": -16,
+      "x": 0.0,
+      "y": 0.0,
+      "span": "tight"
+    },
+    {
+      "beat": 140.0,
+      "type": "gate",
+      "angle": 34,
+      "x": 0.0,
+      "y": 0.22,
+      "span": "normal"
+    },
+    {
+      "beat": 141.0,
+      "type": "gate",
+      "angle": 10,
+      "x": 0.0,
+      "y": 0.06,
+      "span": "normal"
+    },
+    {
+      "beat": 142.0,
+      "type": "gate",
+      "angle": -34,
+      "x": 0.0,
+      "y": -0.22,
+      "span": "normal"
+    },
+    {
+      "beat": 143.0,
+      "type": "gate",
+      "angle": -10,
+      "x": 0.0,
+      "y": -0.06,
+      "span": "normal"
+    },
+    {
+      "beat": 144.0,
+      "type": "crush",
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 146.0,
+      "type": "gate",
+      "angle": 0,
+      "x": 0.0,
+      "y": 0.0,
+      "span": "wide"
+    },
+    {
+      "beat": 147.0,
+      "type": "gate",
+      "angle": 24,
+      "x": 0.0,
+      "y": 0.14,
+      "span": "normal"
+    },
+    {
+      "beat": 148.0,
+      "type": "gate",
+      "angle": -36,
+      "x": 0.0,
+      "y": 0.22,
+      "span": "normal"
+    },
+    {
+      "beat": 148.5,
+      "type": "gate",
+      "angle": -26,
+      "x": 0.0,
+      "y": 0.0,
+      "span": "normal"
+    },
+    {
+      "beat": 149.0,
+      "type": "gate",
+      "angle": 0,
+      "x": 0.0,
+      "y": 0.06,
+      "span": "normal"
+    },
+    {
+      "beat": 150.0,
+      "type": "gate",
+      "angle": 36,
+      "x": 0.0,
+      "y": -0.22,
+      "span": "normal"
+    },
+    {
+      "beat": 150.5,
+      "type": "gate",
+      "angle": 26,
+      "x": 0.0,
+      "y": 0.0,
+      "span": "normal"
+    },
+    {
+      "beat": 151.0,
+      "type": "gate",
+      "angle": 14,
+      "x": 0.0,
+      "y": -0.06,
+      "span": "normal"
+    },
+    {
+      "beat": 151.5,
+      "type": "gate",
+      "angle": 4,
+      "x": 0.0,
+      "y": 0.0,
+      "span": "normal"
+    },
+    {
+      "beat": 152.0,
+      "type": "crush",
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 154.0,
+      "type": "gate",
+      "angle": 16,
+      "x": 0.0,
+      "y": 0.0,
+      "span": "tight"
+    },
+    {
+      "beat": 156.0,
+      "type": "gate",
+      "angle": -36,
+      "x": 0.0,
+      "y": 0.22,
+      "span": "normal"
+    },
+    {
+      "beat": 157.0,
+      "type": "gate",
+      "angle": 0,
+      "x": 0.0,
+      "y": 0.06,
+      "span": "normal"
+    },
+    {
+      "beat": 158.0,
+      "type": "gate",
+      "angle": 36,
+      "x": 0.0,
+      "y": -0.22,
+      "span": "normal"
+    },
+    {
+      "beat": 159.0,
+      "type": "gate",
+      "angle": 14,
+      "x": 0.0,
+      "y": -0.06,
+      "span": "normal"
+    },
+    {
+      "beat": 160.0,
+      "type": "crush",
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 162.0,
+      "type": "gate",
+      "angle": 0,
+      "x": 0.0,
+      "y": 0.0,
+      "span": "wide"
+    },
+    {
+      "beat": 163.0,
+      "type": "gate",
+      "angle": -24,
+      "x": 0.0,
+      "y": 0.14,
+      "span": "normal"
+    },
+    {
+      "beat": 164.0,
+      "type": "gate",
+      "angle": 34,
+      "x": 0.0,
+      "y": 0.22,
+      "span": "normal"
+    },
+    {
+      "beat": 164.5,
+      "type": "gate",
+      "angle": 24,
+      "x": 0.0,
+      "y": 0.0,
+      "span": "normal"
+    },
+    {
+      "beat": 165.0,
+      "type": "gate",
+      "angle": 10,
+      "x": 0.0,
+      "y": 0.06,
+      "span": "normal"
+    },
+    {
+      "beat": 166.0,
+      "type": "gate",
+      "angle": -34,
+      "x": 0.0,
+      "y": -0.22,
+      "span": "normal"
+    },
+    {
+      "beat": 166.5,
+      "type": "gate",
+      "angle": -24,
+      "x": 0.0,
+      "y": 0.0,
+      "span": "normal"
+    },
+    {
+      "beat": 167.0,
+      "type": "gate",
+      "angle": -10,
+      "x": 0.0,
+      "y": -0.06,
+      "span": "normal"
+    },
+    {
+      "beat": 167.5,
+      "type": "gate",
+      "angle": 0,
+      "x": 0.0,
+      "y": 0.0,
+      "span": "normal"
+    },
+    {
+      "beat": 168.0,
+      "type": "crush",
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 170.0,
+      "type": "gate",
+      "angle": -16,
+      "x": 0.0,
+      "y": 0.0,
+      "span": "tight"
+    },
+    {
+      "beat": 172.0,
+      "type": "gate",
+      "angle": 34,
+      "x": 0.0,
+      "y": 0.22,
+      "span": "normal"
+    },
+    {
+      "beat": 173.0,
+      "type": "gate",
+      "angle": 10,
+      "x": 0.0,
+      "y": 0.06,
+      "span": "normal"
+    },
+    {
+      "beat": 174.0,
+      "type": "gate",
+      "angle": -34,
+      "x": 0.0,
+      "y": -0.22,
+      "span": "normal"
+    },
+    {
+      "beat": 176.0,
+      "type": "drift",
+      "angle": 0,
+      "x": 0.0,
+      "y": 0.0
+    }
+  ]
+}

@@ -1,0 +1,551 @@
+{
+  "id": "no-remorse",
+  "title": "NO REMORSE",
+  "artist": "PULSAR Library",
+  "bpm": 113.32,
+  "offsetMs": 40,
+  "approachBeats": 4,
+  "audioUrl": "./assets/audio/track-06.mp3",
+  "notes": [
+    {
+      "beat": 4.0,
+      "type": "crush",
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 6.0,
+      "type": "gate",
+      "angle": 0,
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 8.0,
+      "type": "gate",
+      "angle": 0,
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 10.0,
+      "type": "gate",
+      "angle": -24,
+      "x": 0.0,
+      "y": -0.05
+    },
+    {
+      "beat": 12.0,
+      "type": "crush",
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 14.0,
+      "type": "gate",
+      "angle": 0,
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 16.0,
+      "type": "gate",
+      "angle": 0,
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 18.0,
+      "type": "gate",
+      "angle": -24,
+      "x": 0.0,
+      "y": -0.05
+    },
+    {
+      "beat": 20.0,
+      "type": "crush",
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 23.0,
+      "type": "gate",
+      "angle": 30,
+      "x": 0.0,
+      "y": 0.08
+    },
+    {
+      "beat": 24.0,
+      "type": "gate",
+      "angle": 18,
+      "x": 0.0,
+      "y": 0.05
+    },
+    {
+      "beat": 26.0,
+      "type": "gate",
+      "angle": -18,
+      "x": 0.0,
+      "y": -0.05
+    },
+    {
+      "beat": 28.0,
+      "type": "crush",
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 30.0,
+      "type": "gate",
+      "angle": 18,
+      "x": 0.0,
+      "y": 0.05
+    },
+    {
+      "beat": 32.0,
+      "type": "gate",
+      "angle": 18,
+      "x": 0.0,
+      "y": 0.05
+    },
+    {
+      "beat": 34.0,
+      "type": "gate",
+      "angle": -18,
+      "x": 0.0,
+      "y": -0.05
+    },
+    {
+      "beat": 36.0,
+      "type": "crush",
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 38.0,
+      "type": "gate",
+      "angle": -26,
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 40.0,
+      "type": "gate",
+      "angle": 26,
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 42.0,
+      "type": "gate",
+      "angle": 0,
+      "x": 0.0,
+      "y": -0.1
+    },
+    {
+      "beat": 44.0,
+      "type": "crush",
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 46.0,
+      "type": "gate",
+      "angle": 26,
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 48.0,
+      "type": "gate",
+      "angle": 26,
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 50.0,
+      "type": "gate",
+      "angle": 0,
+      "x": 0.0,
+      "y": -0.1
+    },
+    {
+      "beat": 52.0,
+      "type": "crush",
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 55.0,
+      "type": "gate",
+      "angle": 0,
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 56.0,
+      "type": "gate",
+      "angle": 0,
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 58.0,
+      "type": "gate",
+      "angle": -24,
+      "x": 0.0,
+      "y": -0.05
+    },
+    {
+      "beat": 60.0,
+      "type": "crush",
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 62.0,
+      "type": "gate",
+      "angle": 0,
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 64.0,
+      "type": "gate",
+      "angle": 0,
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 66.0,
+      "type": "gate",
+      "angle": -24,
+      "x": 0.0,
+      "y": -0.05
+    },
+    {
+      "beat": 68.0,
+      "type": "drift",
+      "angle": -14,
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 72.0,
+      "type": "drift",
+      "angle": 0,
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 76.0,
+      "type": "crush",
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 78.0,
+      "type": "gate",
+      "angle": 30,
+      "x": 0.0,
+      "y": 0.08
+    },
+    {
+      "beat": 80.0,
+      "type": "drift",
+      "angle": 14,
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 84.0,
+      "type": "drift",
+      "angle": 0,
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 88.0,
+      "type": "crush",
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 91.0,
+      "type": "gate",
+      "angle": 30,
+      "x": 0.0,
+      "y": 0.08
+    },
+    {
+      "beat": 92.0,
+      "type": "gate",
+      "angle": 18,
+      "x": 0.0,
+      "y": 0.05
+    },
+    {
+      "beat": 94.0,
+      "type": "gate",
+      "angle": -18,
+      "x": 0.0,
+      "y": -0.05
+    },
+    {
+      "beat": 96.0,
+      "type": "crush",
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 98.0,
+      "type": "gate",
+      "angle": 18,
+      "x": 0.0,
+      "y": 0.05
+    },
+    {
+      "beat": 100.0,
+      "type": "gate",
+      "angle": 18,
+      "x": 0.0,
+      "y": 0.05
+    },
+    {
+      "beat": 102.0,
+      "type": "gate",
+      "angle": -18,
+      "x": 0.0,
+      "y": -0.05
+    },
+    {
+      "beat": 104.0,
+      "type": "crush",
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 107.0,
+      "type": "gate",
+      "angle": -26,
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 108.0,
+      "type": "gate",
+      "angle": 26,
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 110.0,
+      "type": "gate",
+      "angle": 0,
+      "x": 0.0,
+      "y": -0.1
+    },
+    {
+      "beat": 112.0,
+      "type": "crush",
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 114.0,
+      "type": "gate",
+      "angle": 26,
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 116.0,
+      "type": "gate",
+      "angle": 26,
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 118.0,
+      "type": "gate",
+      "angle": 0,
+      "x": 0.0,
+      "y": -0.1
+    },
+    {
+      "beat": 120.0,
+      "type": "crush",
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 123.0,
+      "type": "gate",
+      "angle": 0,
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 124.0,
+      "type": "gate",
+      "angle": 0,
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 126.0,
+      "type": "gate",
+      "angle": -24,
+      "x": 0.0,
+      "y": -0.05
+    },
+    {
+      "beat": 128.0,
+      "type": "crush",
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 130.0,
+      "type": "gate",
+      "angle": 0,
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 132.0,
+      "type": "gate",
+      "angle": 0,
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 134.0,
+      "type": "gate",
+      "angle": -24,
+      "x": 0.0,
+      "y": -0.05
+    },
+    {
+      "beat": 136.0,
+      "type": "crush",
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 138.0,
+      "type": "gate",
+      "angle": 30,
+      "x": 0.0,
+      "y": 0.08
+    },
+    {
+      "beat": 140.0,
+      "type": "gate",
+      "angle": 18,
+      "x": 0.0,
+      "y": 0.05
+    },
+    {
+      "beat": 142.0,
+      "type": "gate",
+      "angle": -18,
+      "x": 0.0,
+      "y": -0.05
+    },
+    {
+      "beat": 144.0,
+      "type": "crush",
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 146.0,
+      "type": "gate",
+      "angle": 18,
+      "x": 0.0,
+      "y": 0.05
+    },
+    {
+      "beat": 148.0,
+      "type": "gate",
+      "angle": 18,
+      "x": 0.0,
+      "y": 0.05
+    },
+    {
+      "beat": 150.0,
+      "type": "gate",
+      "angle": -18,
+      "x": 0.0,
+      "y": -0.05
+    },
+    {
+      "beat": 152.0,
+      "type": "crush",
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 154.0,
+      "type": "gate",
+      "angle": -26,
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 156.0,
+      "type": "gate",
+      "angle": 26,
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 158.0,
+      "type": "gate",
+      "angle": 0,
+      "x": 0.0,
+      "y": -0.1
+    },
+    {
+      "beat": 160.0,
+      "type": "crush",
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 162.0,
+      "type": "gate",
+      "angle": 26,
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 164.0,
+      "type": "gate",
+      "angle": 26,
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 166.0,
+      "type": "gate",
+      "angle": 0,
+      "x": 0.0,
+      "y": -0.1
+    },
+    {
+      "beat": 168.0,
+      "type": "crush",
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "beat": 171.0,
+      "type": "gate",
+      "angle": 0,
+      "x": 0.0,
+      "y": 0.0
+    }
+  ]
+}
